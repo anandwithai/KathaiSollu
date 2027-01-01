@@ -27,3 +27,9 @@ Custom rig definitions, bone mesh deformation, audio, frame-by-frame drawing, cl
 ## Reusable motion library
 
 Open **Motions** and choose Walk, Run, Wave, Jump, Idle, Talk, Dance, or Shrug. Each is a reusable rigged animation, not just a single static pose. Set cycle length and repeat count, then apply it at the playhead to the selected character or all visible characters. Walk and Run support in-place animation or horizontal travel. You can save a character's existing keyframes as a reusable custom motion. Applying a motion replaces keyframes inside its chosen span and can extend the scene (up to 30 seconds).
+
+## Character appearance and new scenes
+
+Click **Looks** above the stage, or use **Face emotions** / **Wardrobe** in the selected character's Properties. Browse 24 expressions, 16 everyday clothing choices, 12 original superhero outfits and independent headwear. Outfits and facial expressions are pose attributes: changes create a keyframe at the current playhead, so they can switch during playback. Headwear can match the outfit automatically or be selected independently. Saved characters retain their currently selected look. All the existing built-in rigs and their motions use the same wardrobe system.
+
+The scene library includes 20 additional original minimalist backgrounds: beach, forest, mountain trail, rainy street, rooftop, skyline, outer space, Moon base, alien planet, hero headquarters, classroom, hospital, laboratory, airport, train platform, supermarket, football field, castle courtyard, restaurant and cinema.
