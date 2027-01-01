@@ -17,3 +17,13 @@ An original, dependency-free browser-based 2D skeletal animation studio. Build s
 ## First release limitations
 
 Custom rig definitions, bone mesh deformation, audio, frame-by-frame drawing, cloud synchronization, offline service worker caching, and GIF/PNG sequence exports are not yet implemented. Video export records in real time and depends on browser MediaRecorder support. The assets are original programmatic illustrations and do not copy any existing cartoon characters.
+
+## Subtitles and minimal cartoon collection
+
+- Click **CC Subtitles** or the caption track in the timeline. Move the playhead and add a cue. Set its exact start/end time, edit the text, and save. Cues remain editable and are stored per scene. Captions cannot overlap within a scene.
+- Choose caption size, text color, top/bottom placement, and dark-box/shadow/plain appearance. Captions are rendered into PNG and video exports unless **Show on video** is disabled. Export a scene or the full story as a standalone SRT file; story timings include cumulative scene durations.
+- The new Minimal cartoons group includes six original rigged designs with simple silhouettes, sparse facial features, and flat colors. There are also twenty new modular story props and eight minimal backgrounds. Existing characters and projects remain compatible.
+
+## Reusable motion library
+
+Open **Motions** and choose Walk, Run, Wave, Jump, Idle, Talk, Dance, or Shrug. Each is a reusable rigged animation, not just a single static pose. Set cycle length and repeat count, then apply it at the playhead to the selected character or all visible characters. Walk and Run support in-place animation or horizontal travel. You can save a character's existing keyframes as a reusable custom motion. Applying a motion replaces keyframes inside its chosen span and can extend the scene (up to 30 seconds).
