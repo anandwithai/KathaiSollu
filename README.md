@@ -80,3 +80,44 @@ abstractions. General-purpose variables, user-defined functions and loops, camer
 commands, and audio are not implemented in v1. Everything runs locally without
 an API or additional backend.
 
+
+## Almost Habitable hand-inked profile actor
+
+The character library now includes **Niko Vale (Ink)**, an original side-profile
+actor with bold hand-inked contours, a compact neck and consistently oriented
+spacesuit and oxygen pack. This is an additive, script-first renderer, not a
+replacement for the original skeletal characters. Existing project JSON and
+KathaiScript remain compatible.
+
+The profile actor uses a separately authored stride with contact, down, passing
+and up poses, arm counter-swing, a planted stance and horizontal distance
+scaled to the actor. **Walk** in Motions and `walk` in KathaiScript use this
+stride for Niko only. Alternatively use the explicit `stride` command:
+
+```text
+scene "Niko explores":
+    background "Alien planet"
+    duration 7s
+    fps 24
+    character niko = "Niko Vale (Ink)" at (100, 310)
+    at 0s:
+        niko.stride(to=(650, 310), duration=4s)
+    at 4s:
+        niko.emotion = "Panic" over 0.6s
+    at 5s:
+        niko.wave(duration=1.2s)
+```
+
+The stride accepts horizontal destinations and can play in place without
+`to=`. Move, scale, flip, rotation, emotion and scripted arm gestures use the
+existing timeline; raw exported keyframes preserve the new stride channels.
+The profile actor's manual hit area supports moving the character; classic
+skeletal handles are intentionally not offered for it, because its artwork
+and gait are differently authored. The original cast's rig controls and
+clothing system are unchanged. Niko uses his series spacesuit and its own
+color palette; the usual wardrobe isn't yet mapped to the profile art.
+Expression drawings support neutral/uncertain/panic states; more character
+profiles and authored movement clips can be added after testing them.
+
+For development regression tests, install `@napi-rs/canvas` in a Node environment
+and run `node test-ink-profile.cjs`. The static site itself requires no packages.
